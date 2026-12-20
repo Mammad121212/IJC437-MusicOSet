@@ -3,7 +3,7 @@
 **IJC437 Introduction to Data Science - University of Sheffield**
 
 A reproducible Python project investigating the relationship between acoustic characteristics and relative chart success using the MusicOSet dataset (1964–2018).
-.
+
 [GitHub Repository](https://github.com/Mammad121212/IJC437-MusicOSet) · [Python Notebooks](https://github.com/Mammad121212/IJC437-MusicOSet/tree/main/notebooks) · [GitHub Profile](https://github.com/Mammad121212)
 
 ## Project overview
