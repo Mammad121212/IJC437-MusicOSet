@@ -1,0 +1,6 @@
+Model,True Negatives,False Positives,False Negatives,True Positives
+Majority Class Baseline,4387,0,2901,0
+Logistic Regression,4366,21,2883,18
+Decision Tree,4387,0,2901,0
+Random Forest,3994,393,2588,313
+KNN,3021,1366,1944,957
