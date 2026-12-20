@@ -1,0 +1,4 @@
+Dataset,Original records,Retained records,Excluded records,Excluded percentage
+Song metadata,20405,19689,716,3.508943886302377
+Acoustic features,20405,19689,716,3.508943886302377
+Annual popularity,25193,24289,904,3.588298336839598
