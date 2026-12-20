@@ -1,4 +1,4 @@
-# Predicting Relative Chart Success Using Audio Features
+# Predicting Relative Chart Success Using Audio Features.
 
 **IJC437 Introduction to Data Science - University of Sheffield**
 
